@@ -8,12 +8,13 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "server" :"json-server --watch src/tasks.json --port 5000 "
+    "server": "json-server --watch src/tasks.json --port 5000 "
   },
   "dependencies": {
     "json-server": "^1.0.0-beta.15",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "react-icons": "^5.7.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
