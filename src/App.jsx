@@ -1,13 +1,15 @@
+
 import CurrentTasks from "./components/currentTasks"
+import AddEitTask from "./components/AddEitTasks"
 function App() {
   return (
     <div className="container"><h1>
       Task managements </h1>
       <div className="main-content">
-       {/* current task */}
+      
        <CurrentTasks />
+       <AddEitTask/>
        
-       {/* add new task */}
 
       </div>
    </div>
