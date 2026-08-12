@@ -96,22 +96,27 @@ button:hover {
 .btn-delete {
   background-color: #f44336;
 }
+
 .btn-clear-edit {
   background-color: #f44336;
 }
+
 .edit-buttons {
   display: flex;
   justify-content: space-between;
 }
+
 .completed-tasks {
   background: white;
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
 }
 
 .priority-high {
   color: #28a745;
+
   font-weight: bold;
 }
 
@@ -121,9 +126,12 @@ button:hover {
 }
 
 .priority-low {
-  color: #dc3545;;
+
+  color: #dc3545;
+
   font-weight: bold;
 }
+
 .checked-button {
   color: #28a745;
 }
