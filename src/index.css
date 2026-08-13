@@ -116,19 +116,16 @@ button:hover {
 
 .priority-high {
   color: #28a745;
-
   font-weight: bold;
 }
 
 .priority-medium {
-  color: #ffc107;
+  color: #fd7e14;
   font-weight: bold;
 }
 
 .priority-low {
-
   color: #dc3545;
-
   font-weight: bold;
 }
 
