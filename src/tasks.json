@@ -1,4 +1,5 @@
-{"tasks": [
+{
+  "tasks": [
     {
       "title": "Design Login Page",
       "priority": "Medium",
@@ -70,6 +71,25 @@
       "dueDate": "2025-03-20T12:00:00Z",
       "completedAt": "",
       "status": "Pending"
+    },
+    {
+      "title": "task demo",
+      "priority": "low",
+      "createdAt": "2026-08-13T12:20:30.085Z",
+      "dueDate": "2026-07-30",
+      "completedAt": "",
+      "status": "pending",
+      "id": "BSON4eKk-YE"
+    },
+    {
+      "title": "task demo",
+      "priority": "low",
+      "createdAt": "2026-08-13T12:20:30.085Z",
+      "dueDate": "2026-07-30",
+      "completedAt": "",
+      "status": "pending",
+      "id": "D5xFmOCHBLU"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
