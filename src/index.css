@@ -1,3 +1,8 @@
+/* Global styles for the To Do app.
+   - Uses CSS variables for colors so themes (light/dark) can swap values.
+   - The `.dark` class on `body` (set in App.jsx) flips the variables for dark mode.
+   - Keep contrast high in dark mode by using bright text on dark backgrounds.
+*/
 * {
   box-sizing: border-box;
   margin: 0;
@@ -8,7 +13,9 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   padding: 20px;
-  background-color: #f5f5f5;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 250ms ease, color 250ms ease;
 }
 
 .container {
@@ -16,9 +23,37 @@ body {
   margin: 0 auto;
 }
 
+:root {
+  /* Light theme variables (defaults) */
+  --bg: #f5f5f5;
+  --card: #ffffff;
+  --text: #222222;
+  --muted: #9aa3ad;
+  --accent: #4caf50;
+  --th-bg: #f8f9fa;
+  --border: #e6e6e6;
+  --shadow: 0 2px 4px rgba(16,24,32,0.08);
+}
+
+.dark {
+  /* Dark theme variables: chosen to maintain high contrast and accessible text color */
+  --bg: #0f1720;
+  --card: #111318;
+  --text: #e6eef6;
+  --muted: #9aa3ad;
+  --accent: #4caf50;
+  --th-bg: #0e1420;
+  --border: #20262e;
+  --shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+
+.container {
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
 h1 {
   text-align: center;
-  color: #333;
+  color: var(--text);
   margin-bottom: 30px;
 }
 
@@ -30,17 +65,19 @@ h1 {
 }
 
 .tasks-column {
-  background: white;
+  background: var(--card);
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 }
 
 .task-form {
-  background: white;
+  background: var(--card);
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 }
 
 table {
@@ -53,15 +90,16 @@ th,
 td {
   padding: 12px;
   text-align: left;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
 }
 
 th {
-  background-color: #f8f9fa;
+  background-color: var(--th-bg);
 }
 
 tr:hover {
-  background-color: #f1f1f1;
+  background-color: rgba(255,255,255,0.02);
 }
 
 .form-group {
@@ -69,24 +107,44 @@ tr:hover {
 }
 
 input,
-select {
+select,
+textarea {
   width: 100%;
   padding: 8px;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border);
   border-radius: 4px;
+  background: var(--card);
+  color: var(--text);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(153,163,176,0.7);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: rgba(230,238,246,0.45);
 }
 
 button {
-  background-color: #4caf50;
+  background-color: var(--accent);
   color: white;
   padding: 10px 20px;
   border: none;
   border-radius: 4px;
   cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
 }
 
 button:hover {
-  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(2,6,23,0.08);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .btn-edit {
@@ -107,34 +165,67 @@ button:hover {
 }
 
 .completed-tasks {
-  background: white;
+  background: var(--card);
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 
 }
 
 .priority-high {
   color: #28a745;
-  font-weight: bold;
+  font-weight: 700;
 }
 
 .priority-medium {
-  color: #fd7e14;
-  font-weight: bold;
+  color: #ff9b2f;
+  font-weight: 700;
 }
 
 .priority-low {
-  color: #dc3545;
-  font-weight: bold;
+  color: #ff6b6b;
+  font-weight: 700;
 }
 
 .checked-button {
   color: #28a745;
 }
 
+/* focus / accessibility */
+input:focus, textarea:focus, select:focus, button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(76,175,80,0.12);
+  border-color: var(--accent);
+}
+
+/* icons */
+button svg, .btn-edit svg, .btn-delete svg {
+  vertical-align: middle;
+  color: #fff;
+}
+
+/* ensure header/search contrast */
+header h1 { color: var(--text) }
+header input[aria-label="Search tasks"] { color: var(--text); background: var(--card); border-color: var(--border) }
+
+/* small devices */
+@media (max-width: 600px) {
+  header input[aria-label="Search tasks"] { min-width: 100%; }
+}
+
 @media (max-width: 768px) {
   .main-content {
     grid-template-columns: 1fr;
   }
+}
+
+/* Header search and theme button responsiveness */
+header input[aria-label="Search tasks"] {
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+@media (max-width: 600px) {
+  header { flex-direction: column; align-items: stretch; gap: 10px }
+  header h1 { text-align: left }
 }

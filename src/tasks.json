@@ -1,28 +1,19 @@
 {
   "tasks": [
     {
-      "title": "Design Login Page",
-      "priority": "Medium",
-      "createdAt": "2025-03-08T05:47:37.243Z",
-      "dueDate": "2025-03-29",
-      "completedAt": "",
-      "status": "Pending",
-      "id": "1"
-    },
-    {
       "id": "2",
       "title": "Fix Bug in Payment Module",
       "priority": "Low",
       "createdAt": "2025-03-06T14:30:00Z",
       "dueDate": "2025-03-09T18:00:00Z",
-      "completedAt": "",
-      "status": "Pending"
+      "completedAt": "2026-08-15T09:08:45.365Z",
+      "status": "Completed"
     },
     {
       "title": "Write API Documentation",
-      "priority": "Low",
+      "priority": "medium",
       "createdAt": "2025-03-08T05:45:32.676Z",
-      "dueDate": "2025-03-22",
+      "dueDate": "2026-07-22",
       "completedAt": "",
       "status": "Pending",
       "id": "3"
@@ -37,22 +28,13 @@
       "status": "Pending"
     },
     {
-      "id": "5",
-      "title": "Create Task Management UI",
-      "priority": "High",
-      "createdAt": "2025-03-07T08:00:00Z",
-      "dueDate": "2025-03-14T23:59:59Z",
-      "completedAt": "",
-      "status": "Pending"
-    },
-    {
       "id": "6",
       "title": "Implement JWT Authentication",
       "priority": "Low",
       "createdAt": "2025-03-03T16:20:00Z",
       "dueDate": "2025-03-08T18:30:00Z",
       "completedAt": "",
-      "status": "Pending"
+      "status": "pending"
     },
     {
       "id": "7",
@@ -69,8 +51,8 @@
       "priority": "Low",
       "createdAt": "2025-03-05T12:10:00Z",
       "dueDate": "2025-03-20T12:00:00Z",
-      "completedAt": "",
-      "status": "Pending"
+      "completedAt": "2026-08-15T09:21:53.224Z",
+      "status": "Completed"
     },
     {
       "title": "task demo",
@@ -89,6 +71,43 @@
       "completedAt": "",
       "status": "pending",
       "id": "D5xFmOCHBLU"
+    },
+    {
+      "title": "demo high",
+      "priority": "medium",
+      "createdAt": "2026-08-15T08:29:41.314Z",
+      "dueDate": "2026-08-22",
+      "completedAt": "",
+      "status": "pending",
+      "id": "_Tz6_7hiFvo"
+    },
+    {
+      "title": "demo high",
+      "priority": "medium",
+      "createdAt": "2026-08-15T08:29:41.314Z",
+      "dueDate": "2026-08-22",
+      "completedAt": "",
+      "status": "pending",
+      "id": "vUyNKzpbqbo"
+    },
+    {
+      "title": "jus quran in aqriyo ",
+      "priority": "high",
+      "createdAt": "2026-08-15T09:08:41.658Z",
+      "dueDate": "2026-08-31",
+      "completedAt": "",
+      "status": "pending",
+      "id": "zvVzcXwA-Ag"
+    },
+    {
+      "title": "taska ",
+      "priority": "medium",
+      "createdAt": "2026-08-15T09:15:56.208Z",
+      "dueDate": "2026-08-15",
+      "completedAt": "",
+      "status": "pending",
+      "id": "xPbFNtc2Jjc",
+      "clientTempId": "temp-1786785433072"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
